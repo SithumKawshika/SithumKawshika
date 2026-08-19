@@ -9,7 +9,7 @@
 
 - 👯 I’m looking to collaborate on **my team**
 
-- 📫 How to reach me **sithumkawshika15@gmail.com**
+- 📫 How to reach me **pm.sithumkawshika@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
