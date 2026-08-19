@@ -1,5 +1,8 @@
 <h1 align="center">Hi 👋, I'm Sithum Kawshika</h1>
 <h3 align="center">A passionate frontend developer from Sri Lanka.</h3>
+<p align="center">
+<img src="https://lottiefiles.com/free-animation/coding-Dw5DXgdj9t" width="500"/>
+</p>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sithumkawshika&label=Profile%20views&color=0e75b6&style=flat" alt="sithumkawshika" /> </p>
 
