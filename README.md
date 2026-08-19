@@ -3,11 +3,13 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sithumkawshika&label=Profile%20views&color=0e75b6&style=flat" alt="sithumkawshika" /> </p>
 
-- 🔭 I’m currently working on **geometry project**
+- 📚 Currently exploring Agile methodologies and building real-world systems
 
 - 🌱 I’m currently learning **software engineering**
+ 
+- 🧠 Interested in OOP, DSA, and clean architecture
 
-- 👯 I’m looking to collaborate on **my team**
+- 🏗️ Working on a Campus System (Python, OOP) with modules for buildings, clubs, courses, events, enrollments, students, and employees
 
 - 📫 How to reach me **pm.sithumkawshika@gmail.com**
 
