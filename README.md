@@ -17,7 +17,7 @@
 
 - 📚 Currently exploring Agile methodologies and building real-world systems
 
-- 🌱 I’m currently learning **software engineering**
+- 🌱 I’m currently learning **software engineering**, **QA**, **PM** & **Full-Stack**
  
 - 🧠 Interested in OOP, DSA, and clean architecture
 
